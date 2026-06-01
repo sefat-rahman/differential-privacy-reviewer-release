@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PlotPreserve Differential Privacy Results</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">TVCG supplementary results</p>
+        <h1>PlotPreserve Differential Privacy Results</h1>
+      </div>
+      <a id="repositoryLink" class="repo-link" href="#" target="_blank" rel="noreferrer">
+        Code repository
+      </a>
+    </header>
+
+    <main>
+      <section class="control-band" aria-label="Result filters">
+        <label>
+          <span>Dataset</span>
+          <select id="datasetSelect"></select>
+        </label>
+        <label>
+          <span>Target displacement</span>
+          <select id="targetSelect"></select>
+        </label>
+        <label>
+          <span>Aggregation</span>
+          <select id="aggregationSelect"></select>
+        </label>
+        <label>
+          <span>Preservation objective</span>
+          <select id="objectiveSelect"></select>
+        </label>
+      </section>
+
+      <section class="result-heading" aria-live="polite">
+        <h2 id="selectionTitle">Loading results...</h2>
+        <div id="selectionMeta" class="meta-row"></div>
+      </section>
+
+      <section id="methodGrid" class="method-grid" aria-label="Visualization panels"></section>
+    </main>
+
+    <footer>
+      <span>Static reviewer browser generated from the precomputed CSV and analysis caches.</span>
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
